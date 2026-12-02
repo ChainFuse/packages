@@ -827,15 +827,7 @@ export const workersAiCatalog = {
 					description: 'Different from embedding model, reranker uses question and document as input and directly output similarity instead of embedding. You can get a relevance score by inputting query and passage to the reranker. And the score can be mapped to a float value in [0,1] by sigmoid function.\n\n',
 					created_at: '2025-02-14 12:28:19.009',
 					tags: [],
-					properties: {
-						price: [
-							{
-								unit: 'per M input tokens',
-								price: 0.00311,
-								currency: 'USD',
-							},
-						],
-					},
+					properties: {},
 				},
 			],
 		},
