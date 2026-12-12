@@ -325,6 +325,27 @@ export const workersAiCatalog = {
 					},
 				},
 				{
+					id: '5a1e6633-81b3-49f1-b795-aef5161f679c',
+					source: 1,
+					name: '@cf/cloudflare/clef-2',
+					description: "Clef 2 is Cloudflare's most accurate multimodal decision model. It turns a state and a schema of typed questions into decisions. It reads the state as text, JSON, or up to 32 images, and returns a probability for every allowed option of every question.",
+					created_at: '2026-12-10 04:18:17.741',
+					tags: [],
+					properties: {
+						context_window: 65536,
+						price: [
+							{
+								unit: 'per M input tokens',
+								price: 0.24,
+								currency: 'USD',
+							},
+						],
+						info: 'https://huggingface.co/Cloudflare/clef-2',
+						terms: 'https://huggingface.co/Cloudflare/clef-2/blob/main/LICENSE',
+						vision: true,
+					},
+				},
+				{
 					id: '56482a5b-020e-488d-9c56-11a3ed40719c',
 					source: 1,
 					name: '@cf/swiss-ai/apertus-v1.5-8b',
