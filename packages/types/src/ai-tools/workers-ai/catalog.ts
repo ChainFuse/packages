@@ -161,6 +161,54 @@ export const workersAiCatalog = {
 					},
 				},
 				{
+					id: 'c185e0ab-b416-486e-aa94-ad8bddc67080',
+					source: 1,
+					name: '@cf/deepseek-ai/deepseek-v4.1-flash-1214',
+					description: 'We introduce DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. The model natively processes images and text, and generates text autoregressively.',
+					created_at: '2026-12-14 12:44:58.557',
+					tags: [],
+					properties: {
+						require_workers_paid: true,
+						context_window: 1048576,
+						function_calling: true,
+						hugging_face_id: 'deepseek-ai/DeepSeek-V4.1-Flash-1214',
+						openrouter_slug: 'deepseek/deepseek-v4.1-flash-1214',
+						reasoning: true,
+						reasoning_effort: {
+							supported_efforts: ['max', 'high', 'low', 'none'],
+							default_effort: 'high',
+							default_enabled: true,
+							mandatory: false,
+							normalizes_to: {
+								null: 'high',
+								auto: 'high',
+								minimal: 'none',
+								medium: 'high',
+								xhigh: 'max',
+							},
+						},
+						terms: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/LICENSE',
+						vision: true,
+						price: [
+							{
+								unit: 'per M input tokens',
+								price: 0.3,
+								currency: 'USD',
+							},
+							{
+								unit: 'per M output tokens',
+								price: 1.2,
+								currency: 'USD',
+							},
+							{
+								unit: 'per M cached input tokens',
+								price: 0.006,
+								currency: 'USD',
+							},
+						],
+					},
+				},
+				{
 					id: 'c05fea67-c5a9-49ca-a7ab-446a0d62cb7a',
 					source: 1,
 					name: '@cf/zai-org/glm-5.3',
@@ -579,6 +627,7 @@ export const workersAiCatalog = {
 						function_calling: true,
 						hugging_face_id: 'deepseek-ai/DeepSeek-V4.1-Flash-1017',
 						openrouter_slug: 'deepseek/deepseek-v4.1-flash-1017',
+						planned_deprecation_date: '2026-12-28',
 						reasoning: true,
 						reasoning_effort: {
 							supported_efforts: ['max', 'high', 'low', 'none'],
