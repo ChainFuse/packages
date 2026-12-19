@@ -145,7 +145,6 @@ export const workersAiCatalog = {
 								currency: 'USD',
 							},
 						],
-						lora: true,
 					},
 				},
 				{
@@ -555,7 +554,6 @@ export const workersAiCatalog = {
 								currency: 'USD',
 							},
 						],
-						lora: true,
 						terms: 'https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/LICENSE',
 						vision: true,
 					},
