@@ -156,6 +156,18 @@ export const workersAiCatalog = {
 					tags: [],
 					properties: {
 						context_window: 15000,
+						price: [
+							{
+								unit: 'per M input tokens',
+								price: 0.000011,
+								currency: 'USD',
+							},
+							{
+								unit: 'per M output tokens',
+								price: 0.00011,
+								currency: 'USD',
+							},
+						],
 						lora: true,
 					},
 				},
@@ -349,6 +361,18 @@ export const workersAiCatalog = {
 					tags: [],
 					properties: {
 						context_window: 131000,
+						price: [
+							{
+								unit: 'per M input tokens',
+								price: 0.017,
+								currency: 'USD',
+							},
+							{
+								unit: 'per M output tokens',
+								price: 0.112,
+								currency: 'USD',
+							},
+						],
 						function_calling: true,
 					},
 				},
@@ -567,6 +591,18 @@ export const workersAiCatalog = {
 					tags: [],
 					properties: {
 						context_window: 262140,
+						price: [
+							{
+								unit: 'per M input tokens',
+								price: 0.0011,
+								currency: 'USD',
+							},
+							{
+								unit: 'per M output tokens',
+								price: 0.0011,
+								currency: 'USD',
+							},
+						],
 						function_calling: true,
 					},
 				},
@@ -702,6 +738,7 @@ export const workersAiCatalog = {
 					tags: [],
 					properties: {
 						async_queue: true,
+						context_window: 131000,
 						price: [
 							{
 								unit: 'per M input tokens',
@@ -714,7 +751,6 @@ export const workersAiCatalog = {
 								currency: 'USD',
 							},
 						],
-						context_window: 131000,
 						function_calling: true,
 						terms: 'https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE',
 						vision: true,
@@ -895,7 +931,15 @@ export const workersAiCatalog = {
 					description: 'Different from embedding model, reranker uses question and document as input and directly output similarity instead of embedding. You can get a relevance score by inputting query and passage to the reranker. And the score can be mapped to a float value in [0,1] by sigmoid function.\n\n',
 					created_at: '2025-02-14 12:28:19.009',
 					tags: [],
-					properties: {},
+					properties: {
+						price: [
+							{
+								unit: 'per M input tokens',
+								price: 0.00311,
+								currency: 'USD',
+							},
+						],
+					},
 				},
 			],
 		},
@@ -913,6 +957,23 @@ export const workersAiCatalog = {
 					properties: {
 						partner: true,
 						terms: 'https://bfl.ai/legal/terms-of-service',
+						price: [
+							{
+								unit: 'per image',
+								price: 0.015,
+								currency: 'USD',
+							},
+							{
+								unit: 'per output 512x512 tile',
+								price: 0.002,
+								currency: 'USD',
+							},
+							{
+								unit: 'per input 512x512 tile',
+								price: 0.002,
+								currency: 'USD',
+							},
+						],
 					},
 				},
 				{
@@ -923,6 +984,13 @@ export const workersAiCatalog = {
 					created_at: '2024-08-29 16:37:39.541',
 					tags: [],
 					properties: {
+						price: [
+							{
+								unit: 'per 512 by 512 tile',
+								price: 0.0000528,
+								currency: 'USD',
+							},
+						],
 						terms: 'https://bfl.ai/legal/terms-of-service',
 					},
 				},
@@ -960,6 +1028,23 @@ export const workersAiCatalog = {
 					properties: {
 						partner: true,
 						terms: 'https://bfl.ai/legal/terms-of-service',
+						price: [
+							{
+								unit: 'per image',
+								price: 0.00115,
+								currency: 'USD',
+							},
+							{
+								unit: 'per output 512x512 tile',
+								price: 0.00115,
+								currency: 'USD',
+							},
+							{
+								unit: 'per input 512x512 tile',
+								price: 0.000236,
+								currency: 'USD',
+							},
+						],
 					},
 				},
 				{
@@ -972,6 +1057,18 @@ export const workersAiCatalog = {
 					properties: {
 						partner: true,
 						terms: 'https://bfl.ai/legal/terms-of-service',
+						price: [
+							{
+								unit: 'per output 512x512 tile',
+								price: 0.000412,
+								currency: 'USD',
+							},
+							{
+								unit: 'per input 512x512 tile',
+								price: 0.000206,
+								currency: 'USD',
+							},
+						],
 					},
 				},
 				{
@@ -1081,6 +1178,13 @@ export const workersAiCatalog = {
 					created_at: '2023-09-25 19:21:11.898',
 					tags: [],
 					properties: {
+						price: [
+							{
+								unit: 'per audio minute',
+								price: 0.000453,
+								currency: 'USD',
+							},
+						],
 						info: 'https://openai.com/research/whisper',
 					},
 				},
@@ -1269,7 +1373,20 @@ export const workersAiCatalog = {
 					description: 'EmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs—and combinations thereof—into a single, unified 768-dimensional vector space.',
 					created_at: '2026-10-08 12:39:40.122',
 					tags: [],
-					properties: {},
+					properties: {
+						price: [
+							{
+								unit: 'per M input tokens',
+								price: 0.00169,
+								currency: 'USD',
+							},
+							{
+								unit: 'per M output tokens',
+								price: 0,
+								currency: 'USD',
+							},
+						],
+					},
 				},
 			],
 		},
