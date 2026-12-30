@@ -10,7 +10,8 @@
 		"clean": "lerna run --stream clean",
 		"build": "lerna run --stream build",
 		"build:clean": "lerna run --stream build:clean",
-		"test": "lerna run --parallel test"
+		"test": "lerna run --parallel test",
+		"release": "lerna publish from-package --yes && changeset git-tag"
 	},
 	"repository": {
 		"type": "git",

@@ -15,7 +15,8 @@ permissions:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # A cancelled run can stop halfway through publishing
+  cancel-in-progress: false
 
 jobs:
   changelog:
@@ -58,6 +59,7 @@ jobs:
           enableCrossOsArchive: true
       - uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
         with:
-          publish-script: npx lerna publish from-package --yes
+          # Lerna publishes; the tag command then reports what is untagged to the action, which is what it creates the tags and GitHub releases from
+          publish-script: npm run release
           create-github-releases: true
           github-token: ${{ github.token }}
