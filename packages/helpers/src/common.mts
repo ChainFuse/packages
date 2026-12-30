@@ -1,5 +1,3 @@
-import type { Chalk } from 'chalk';
-
 export class Helpers {
 	/**
 	 * Generates a unique RGB color based unique to the provided string ID. The RGB values are clamped to a range that ensures the resulting color is legible
@@ -7,7 +5,7 @@ export class Helpers {
 	 * @param id - The input string used to generate the unique color.
 	 * @returns A tuple containing the RGB values [r, g, b].
 	 */
-	public static uniqueIdColor(id: string): Parameters<InstanceType<typeof Chalk>['rgb']> {
+	public static uniqueIdColor(id: string): [r: number, g: number, b: number] {
 		// Hash the string to a numeric value
 		let hash = 0;
 		for (let i = 0; i < id.length; i++) {
