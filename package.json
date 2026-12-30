@@ -10,9 +10,7 @@
 		"clean": "lerna run --stream clean",
 		"build": "lerna run --stream build",
 		"build:clean": "lerna run --stream build:clean",
-		"test": "lerna run --parallel test",
-		"ci:catalog:azure": "npm run base -- --env-file-if-exists=./ciScripts/azure.dev.vars ./ciScripts/azure-catalog.mts",
-		"postci:catalog:azure": "prettier --write packages/types/src/ai-tools/azure/catalog.ts"
+		"test": "lerna run --parallel test"
 	},
 	"repository": {
 		"type": "git",
@@ -30,10 +28,6 @@
 	],
 	"prettier": "@demosjarco/prettier-config",
 	"devDependencies": {
-		"@actions/core": "^3.0.1",
-		"@azure/arm-cognitiveservices": "^8.1.0",
-		"@azure/arm-resources-subscriptions": "^2.1.1",
-		"@azure/identity": "^4.14.1",
 		"@changesets/changelog-github": "^1.0.1",
 		"@changesets/cli": "^3.0.3",
 		"@demosjarco/prettier-config": "^1.0.2",

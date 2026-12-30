@@ -44,26 +44,6 @@
 			"types": "./dist/index.d.ts",
 			"default": "./dist/index.js"
 		},
-		"./ai-tools": {
-			"import": "./dist/ai-tools/index.js",
-			"types": "./dist/ai-tools/index.d.ts"
-		},
-		"./ai-tools/azure": {
-			"import": "./dist/ai-tools/azure/index.js",
-			"types": "./dist/ai-tools/azure/index.d.ts"
-		},
-		"./ai-tools/azure/catalog": {
-			"import": "./dist/ai-tools/azure/catalog.js",
-			"types": "./dist/ai-tools/azure/catalog.d.ts"
-		},
-		"./ai-tools/workers-ai": {
-			"import": "./dist/ai-tools/workers-ai/index.js",
-			"types": "./dist/ai-tools/workers-ai/index.d.ts"
-		},
-		"./ai-tools/workers-ai/catalog": {
-			"import": "./dist/ai-tools/workers-ai/catalog.js",
-			"types": "./dist/ai-tools/workers-ai/catalog.d.ts"
-		},
 		"./d0": {
 			"import": "./dist/d0/index.js",
 			"types": "./dist/d0/index.d.ts"
@@ -95,11 +75,9 @@
 	},
 	"prettier": "@demosjarco/prettier-config",
 	"dependencies": {
-		"validator": "^13.15.35",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "^5.20261104.1",
-		"@types/validator": "^13.15.10"
+		"@cloudflare/workers-types": "^5.20261104.1"
 	}
 }
