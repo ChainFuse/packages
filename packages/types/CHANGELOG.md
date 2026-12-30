@@ -1,5 +1,23 @@
 # @chainfuse/types
 
+## 5.0.0
+
+### Major Changes
+
+- [#1172](https://github.com/ChainFuse/packages/pull/1172) [`3a7ef7f`](https://github.com/ChainFuse/packages/commit/3a7ef7f690ec698183b9a45ab9deb249bdbf4ea1) Thanks [@demosjarco](https://github.com/demosjarco)! - Remove `@chainfuse/types/ai-tools` and everything under it: the model enums, their Zod schemas and types, the default models, and the Azure and Workers AI catalogs. Models are now chosen by Flagship flags and automatic routing. Also drops the unused `validator` dependency
+
+### Minor Changes
+
+- [#1175](https://github.com/ChainFuse/packages/pull/1175) [`11f4c48`](https://github.com/ChainFuse/packages/commit/11f4c4880b68121255e25e3e918dfb3dc224a20c) Thanks [@demosjarco](https://github.com/demosjarco)! - Make both packages tree-shakable: they are marked free of side effects, so bundlers drop what you don't import
+
+    Removed from `@chainfuse/helpers`:
+
+    - `NetHelpers.cfApi` and `cfApiConfig`. Use `createClient` from `cloudflare/tree-shakable` with only the resources you need
+    - `NetHelpers.loggingFetch`, `loggingFetchInit`, `loggingFetchInitLogging`, `methodColors`, `isRequestLike` and the `LoggingFetchInitType` type. Use `fetch`
+    - The logging argument of `DiscordHelpers.discordRest` and `DiscordHelpers.disordRestLogging`. The cache lifetime is now the second argument
+
+    The `chalk`, `cloudflare` and `strip-ansi` dependencies are gone with them
+
 ## 4.2.36
 
 ### Patch Changes
