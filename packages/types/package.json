@@ -31,6 +31,7 @@
 		"build:clean": "npm run build -- --build --clean && npm run build"
 	},
 	"type": "module",
+	"sideEffects": false,
 	"bugs": {
 		"url": "https://github.com/ChainFuse/packages/issues"
 	},
